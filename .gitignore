@@ -1,0 +1,24 @@
+# Local-only video archive (downloaded from Vimeo, too large for git)
+videos/
+
+# Raw Vimeo metadata dumps and placeholder thumbnails (catalog.json is kept)
+data/*.info.json
+data/*.jpg
+data/download.log
+
+# macOS
+.DS_Store
+._*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Claude local settings (per-user)
+.claude/settings.local.json
+
+# Node (if you ever add a build step)
+node_modules/
+dist/
+.cache/

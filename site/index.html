@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>HDAN Films — Hamdan Ali</title>
+<meta name="description" content="HDAN Films — Cinematography and direction by Hamdan Ali. Selected works in narrative, music video, and travel." />
+<meta property="og:title" content="HDAN Films — Hamdan Ali" />
+<meta property="og:description" content="Selected works by Hamdan Ali — cinematographer and filmmaker." />
+<meta property="og:image" content="thumbs/728278767.jpg" />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top">
+    <span class="brand-mark">HDAN</span>
+    <span class="brand-sub">Films</span>
+  </a>
+  <nav class="nav-links">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Cinematography &middot; Direction</p>
+      <h1 class="hero-title">
+        <span class="line">A film is</span>
+        <span class="line italic">a moving photograph</span>
+        <span class="line">— Hamdan Ali</span>
+      </h1>
+      <p class="hero-lede">Selected works in narrative, music video, and travel. Based between Lahore and the road.</p>
+      <a class="hero-cta" href="#work">
+        <span>View the reel</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </div>
+    <div class="hero-meta">
+      <div><span>01 —</span> 8 films</div>
+      <div><span>02 —</span> 2015 / 2022</div>
+      <div><span>03 —</span> Lahore · Beach · The Machine Universe</div>
+    </div>
+  </section>
+
+  <section id="work" class="work">
+    <div class="section-head">
+      <p class="eyebrow">Selected work</p>
+      <h2>The Reel</h2>
+    </div>
+    <div class="filters" role="tablist" aria-label="Filter films">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="film">Film</button>
+      <button class="filter" data-filter="music">Music Video</button>
+      <button class="filter" data-filter="short">Short</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="about-grid">
+      <div class="about-img" aria-hidden="true">
+        <img src="thumbs/733061919.jpg" alt="" />
+      </div>
+      <div class="about-text">
+        <p class="eyebrow">About</p>
+        <h2>Hamdan Ali</h2>
+        <p>HDAN Films is the working name of Hamdan Ali — a cinematographer and director shooting between Lahore, the coast, and wherever the light is good.</p>
+        <p>The work moves between narrative shorts, music videos for <em>The Machine Universe</em>, and small, quiet travel pieces. The throughline is observation — looking long enough that a place starts to give something back.</p>
+        <p>Available for commissions in cinematography, direction, and second unit. Reach out below.</p>
+        <dl class="about-list">
+          <div><dt>Roles</dt><dd>Director · DOP · Editor</dd></div>
+          <div><dt>Formats</dt><dd>Narrative · Music · Doc</dd></div>
+          <div><dt>Based</dt><dd>Lahore, Pakistan</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="contact-inner">
+      <p class="eyebrow">Contact</p>
+      <h2>Let's make something.</h2>
+      <p class="contact-lede">For commissions, collaboration, and screening enquiries.</p>
+      <div class="contact-links">
+        <a href="https://vimeo.com/hdanfilms" target="_blank" rel="noopener">Vimeo</a>
+        <span class="sep">·</span>
+        <a href="mailto:hello@hdanfilms.com">Email</a>
+        <span class="sep">·</span>
+        <a href="#" data-instagram>Instagram</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-row">
+    <span>&copy; <span id="year"></span> HDAN Films</span>
+    <span>Hamdan Ali · Cinematographer</span>
+  </div>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <button class="modal-close" aria-label="Close" id="modalClose">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
+  </button>
+  <div class="modal-stage">
+    <div class="modal-frame" id="modalFrame"></div>
+    <div class="modal-caption">
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <p class="modal-credits" id="modalCredits"></p>
+    </div>
+  </div>
+</div>
+
+<script src="catalog.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
